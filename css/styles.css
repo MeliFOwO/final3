@@ -1,0 +1,167 @@
+/* Color variables */
+:root {
+    --primary-color: #28a745;
+    --secondary-color: #20c997;
+}
+
+/* Logo button */
+.logo-button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logo-button:hover {
+    background-color: transparent;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero .lead {
+    font-size: 1.5rem;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-top: 4rem;
+}
+
+/* Contacto section */
+#contact h2 {
+    color: var(--primary-color);
+}
+
+#contact form {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    margin-top: 2rem;
+}
+
+/* Responsivo */
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .hero .lead {
+        font-size: 1rem;
+    }
+    .hero {
+        padding: 30px 0;
+    }
+    .logo-button {
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+    }
+    #contact form {
+        padding: 1rem;
+    }
+    .hero img {
+        margin-top: 2rem;
+        width: 100%;
+        height: auto;
+    }
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    .navbar-toggler {
+        border: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero .lead {
+        font-size: 1.2rem;
+    }
+    .hero {
+        padding: 50px 0;
+    }
+    .logo-button {
+        width: 45px;
+        height: 45px;
+        font-size: 13px;
+    }
+    #contact form {
+        padding: 1.5rem;
+    }
+    .hero img {
+        margin-top: 3rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+    .hero .lead {
+        font-size: 1.8rem;
+    }
+    .hero {
+        padding: 120px 0;
+    }
+    .logo-button {
+        width: 55px;
+        height: 55px;
+        font-size: 15px;
+    }
+    #contact form {
+        padding: 2.5rem;
+    }
+    .hero img {
+        margin-top: 5rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+    .hero .lead {
+        font-size: 2rem;
+    }
+    .hero {
+        padding: 150px 0;
+    }
+    .logo-button {
+        width: 60px;
+        height: 60px;
+        font-size: 16px;
+    }
+    #contact form {
+        padding: 3rem;
+    }
+    .hero img {
+        margin-top: 6rem;
+    }
+}
